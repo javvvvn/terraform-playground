@@ -1,0 +1,13 @@
+local_file:
+  test:
+    filename: ./foo_test.bar
+    content: test
+  dev:
+    filename: ./foo_dev.bar
+    content: dev
+
+null_resource:
+  A:
+    command: echo null_resource !
+  B:
+    command: echo null_resource !!
